@@ -1,0 +1,8 @@
+{
+  "name": "Forge180",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "postCreateCommand": "npm run setup",
+  "forwardPorts": [3000],
+  "portsAttributes": { "3000": { "label": "Forge180", "onAutoForward": "openBrowser" } },
+  "customizations": { "vscode": { "extensions": ["bradlc.vscode-tailwindcss", "dbaeumer.vscode-eslint"] } }
+}
